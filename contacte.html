@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta amb BiciTaller Gràcia per demanar cita o fer una consulta.">
+  <meta name="keywords" content="contacte, cita taller bicicletes">
+  <meta name="author" content="Nom Cognom">
+  <title>Contacte - BiciTaller Gràcia</title>
+  <link rel="stylesheet" href="estils.css">
+</head>
+<body>
+<header>
+  <h1>BiciTaller Gràcia</h1>
+  <p>Reparació de bicicletes al barri de Gràcia, Barcelona</p>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Inici</a></li>
+    <li><a href="serveis.html">Serveis</a></li>
+    <li><a href="sobre-nosaltres.html">Sobre nosaltres</a></li>
+    <li><a href="contacte.html">Contacte</a></li>
+  </ul>
+</nav>
+
+<main>
+  <h2>Contacta amb nosaltres</h2>
+  <p>Omple el formulari i et respondrem el més aviat possible.</p>
+
+  <form action="#" method="post">
+    <label for="nom">Nom:</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="correu">Correu electrònic:</label>
+    <input type="email" id="correu" name="correu" required>
+
+    <label for="telefon">Telèfon:</label>
+    <input type="tel" id="telefon" name="telefon">
+
+    <label for="tipus">Tipus de bicicleta:</label>
+    <select id="tipus" name="tipus">
+      <option value="ciutat">Ciutat</option>
+      <option value="muntanya">Muntanya</option>
+      <option value="carretera">Carretera</option>
+      <option value="electrica">Elèctrica</option>
+    </select>
+
+    <label for="missatge">Missatge:</label>
+    <textarea id="missatge" name="missatge" rows="5" required></textarea>
+
+    <!-- Consentiment explícit (RGPD) -->
+    <label>
+      <input type="checkbox" name="privacitat" required>
+      He llegit i accepto la <a href="politica-privacitat.html">política de privadesa</a>
+    </label>
+
+    <button type="submit">Enviar</button>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2026 BiciTaller Gràcia - Projecte fictici d&#39;exemple</p>
+  <p><a href="politica-privacitat.html">Política de privadesa</a></p>
+</footer>
+<div id="galetes">
+  Aquesta web fa servir galetes tècniques. Si continues navegant les acceptes.
+  <button onclick="acceptarGaletes()">Accepto</button>
+</div>
+<script src="galetes.js"></script>
+</body>
+</html>

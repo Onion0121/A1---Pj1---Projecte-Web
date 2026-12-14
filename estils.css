@@ -1,0 +1,162 @@
+/* estils.css - full d'estils del projecte BiciTaller Gracia */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #222222;
+}
+
+header {
+  background-color: #d9381e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* menu principal */
+nav {
+  background-color: #222222;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #d9381e;
+}
+
+main {
+  width: 80%;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+}
+
+h2 {
+  color: #d9381e;
+}
+
+img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+video {
+  width: 100%;
+  max-width: 600px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #dddddd;
+}
+
+/* formulari */
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"] {
+  width: auto;
+}
+
+button {
+  margin-top: 15px;
+  background-color: #d9381e;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #222222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer a {
+  color: #ffcc00;
+}
+
+/* avis de galetes */
+#galetes {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #000000;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+#galetes button {
+  margin-top: 0;
+  margin-left: 10px;
+}
+
+/* RESPONSIVE */
+
+/* tauleta */
+@media (max-width: 900px) {
+  main {
+    width: 90%;
+  }
+  nav a {
+    padding: 12px 12px;
+  }
+}
+
+/* smartphone */
+@media (max-width: 600px) {
+  main {
+    width: 95%;
+    padding: 10px;
+  }
+  nav li {
+    display: block;
+  }
+  header h1 {
+    font-size: 22px;
+  }
+}
